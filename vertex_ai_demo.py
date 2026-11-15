@@ -16,7 +16,10 @@ if prompt:
         contents=prompt,
         config=types.GenerateContentConfig(
             system_instruction=(
-                "You are helping MLOPs students learn about cloud computing. "
+                "You are helping MLOps students learn about cloud computing."
+            ),
+            thinking_config=types.ThinkingConfig(
+                thinking_level=types.ThinkingLevel.LOW,
             ),
             max_output_tokens=1024,
         ),
