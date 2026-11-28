@@ -18,5 +18,5 @@
 
 # Run a python program using our local virtual environment
 cd /home/rcpaffenroth/projects/1_classes/DSCS553_WPI_Fall_2026/turing_example
-venv/bin/jupyter nbconvert --to notebook --execute quickstart_tutorial.ipynb --output=quickstart_tutorial_output.ipynb
+.venv/bin/jupyter nbconvert --to notebook --execute quickstart_tutorial.ipynb --output=quickstart_tutorial_output.ipynb
 

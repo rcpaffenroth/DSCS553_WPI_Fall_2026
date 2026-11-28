@@ -9,5 +9,7 @@ nbconvert
 ipykernel
 matplotlib
 torchvision
+mlflow
+optuna
 
 

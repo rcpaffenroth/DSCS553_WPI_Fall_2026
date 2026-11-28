@@ -5,3 +5,6 @@ data/
 *.onnx
 *.out
 
+mlflow.db
+mlruns/
+
